@@ -1,3 +1,29 @@
+# Expense Tracker
+
+🌐 **Live Website:** https://gowrilavanya373-ctrl.github.io/Expense-Tracker/
+
+A simple and user-friendly Expense Tracker built using React and Vite.
+
+## Features
+- Add and manage expenses
+- Categorize expenses
+- View total expenses
+- Delete expenses
+- Save expenses using localStorage
+
+## Technologies Used
+- React.js
+- Vite
+- JavaScript
+- CSS
+- Browser localStorage
+
+## Run Locally
+```bash
+npm install
+npm run dev
+```
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
